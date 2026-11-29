@@ -25,7 +25,7 @@ The purpose of this project was to learn more about frontend and backend develop
 
 # Development Environment
 
-{Describe the tools that you used to develop the app}
+
 - Visual Studio Code – IDE
 - React – Used to build the user interface using components.
 - Vite – Development server and build tool used to run the React application.
