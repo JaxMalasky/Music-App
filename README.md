@@ -14,6 +14,15 @@ The purpose of this project was to learn more about frontend and backend develop
 
 [Software Demo Video](https://youtu.be/0pdv-un_GsU)
 
+# Web Pages
+
+- HomePage - dispalys buttons to navigate to music explorer or playlist viewer
+- Exploer - displays a list of playable songs and the audio player with a button to add current song to playlist
+- addplaylist - displays a list of playlists to add the currently selected song to
+- PlaylistPage - Displays all playlist in JSON and allows user to create and play playlists, navigates to Home or PlaylistPlayer
+- PlaylistPlayer - displays a audio player with the selected playlist loaded into it to play each songs in the playlist. 
+
+
 # Development Environment
 
 {Describe the tools that you used to develop the app}
