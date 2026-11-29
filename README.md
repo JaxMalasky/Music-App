@@ -47,6 +47,11 @@ The purpose of this project was to learn more about frontend and backend develop
 * [Vite Documentation](https://vite.dev/)
 * [JavaScript Guide](https://www.w3schools.com/js/)
 
+# AI DISCLOSURE
+- AI was used for learning specific tools needed in each of the frameworks(useState, useEffect, audio streaming, HTTP server hosting, fetch, component rendering), learning proper syntax in each language, and troubleshooting. 
+
+
+
 # Future Work
 
 * Biggest problem is that you can not track to specfic points in the music, I think it has to do with the way the audio streamed but I need to look into that. 
